@@ -1,3 +1,4 @@
+//ALU for single-cycle RISC-V processor
 module alu(input [31:0] rd_data1_regfile, input [31:0] rd_data2_mux, input [3:0] alu_op_control, 
 output reg [31:0] result_alu, output zero_alu);
 always @(*) begin
