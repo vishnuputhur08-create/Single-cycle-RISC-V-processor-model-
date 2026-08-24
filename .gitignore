@@ -1,0 +1,14 @@
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+
+# Generated simulation file
+glbl.v
